@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Gride Image Gallery</title>
+	<style>
+		body{
+			margine:0;
+			padding:20px;		
+			font-family:Arial, sans-serif;
+			background-color: yellow
+			}
+		h1{
+			text-align: center;
+			}
+		.gallery{
+			display: grid;
+			grid-template-columns: repeat(4,1fr);
+			grid-auto-rows:30px;
+			gap:50px;}
+		.gallery img{
+			width=10%;
+			height=10%;
+			object-fit: cover;
+			border-radius:5px;
+			}
+		.big{
+			grid-column: span 2;	
+			grid-row: span 2;
+			}
+		.medium{
+			grid-column: span 2;	
+			grid-row: span 1;}
+		.small{grid-column: span 1;	
+			grid-row: span 1;
+			}
+	</style>
+</head>
+<body>
+ 		<h1>My Image Gallery</h1>
+		<div class="gallery">
+			<img src="D:\college\1726580202114.jpg" class="big">
+			<img src="D:\college\1727258007967.jpg" class="small">
+			<img src="D:\college\1727258007967.jpg" class="small">
+			<img src="D:\college\1727258007967.jpg" class="meduim">
+			<img src="D:\college\1727258007967.jpg" class="big">
+			<img src="D:\college\1727258007967.jpg" class="small">
+			<img src="D:\college\1727258007967.jpg" class="small">
+			
+		</div>
+</body>
+</html>	
